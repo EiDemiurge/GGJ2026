@@ -1,0 +1,3 @@
+[gd_scene format=3 uid="uid://ce7locd82ib2n"]
+
+[node name="test sprite" type="AnimatedSprite2D"]
